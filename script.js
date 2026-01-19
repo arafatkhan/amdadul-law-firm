@@ -73,7 +73,7 @@ const observer = new IntersectionObserver((entries) => {
 }, observerOptions);
 
 // Observe all cards and sections
-document.querySelectorAll('.service-card, .location-card, .about-card, .contact-item').forEach(el => {
+document.querySelectorAll('.service-card, .location-card, .about-card, .contact-item, .gallery-item').forEach(el => {
     el.style.opacity = '0';
     el.style.transform = 'translateY(30px)';
     el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
